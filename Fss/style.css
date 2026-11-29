@@ -28,8 +28,9 @@ img {
 }
 
 .logo {
-  font-size: 22px;
-  font-weight: 900;
+  font-family: "Press Start 2P", monospace;
+  font-size: 16px;
+  font-weight: 400;
   letter-spacing: 2px;
   color: #5d6878;
 }
